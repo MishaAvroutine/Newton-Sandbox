@@ -1,4 +1,4 @@
-# [Project Name]
+# Newton Sandbox
 
 A 2D rigid body simulator built on Newtonian mechanics.
 
